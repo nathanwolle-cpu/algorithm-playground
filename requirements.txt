@@ -1,0 +1,4 @@
+# Packages needed to run Algorithm Playground
+# Install with: pip install -r requirements.txt
+streamlit>=1.30   # web app framework (the GUI)
+pandas            # used for the scaling table
